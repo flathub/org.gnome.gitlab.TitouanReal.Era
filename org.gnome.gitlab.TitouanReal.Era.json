@@ -127,8 +127,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://gitlab.gnome.org/TitouanReal/Era/-/package_files/7843/download",
-                    "sha256": "9003e40eac463855ec27e7033af952d837a1d02d6b7c1a6706555d3de9a4a51e",
+                    "url": "https://gitlab.gnome.org/TitouanReal/Era/-/package_files/8897/download",
+                    "sha256": "a6d584898bc87649ba5dabf9c9cc7aeae8963f7f69a9fd58eee8d494f2847e48",
                     "dest-filename": "era.tar.xz"
                 }
             ]
